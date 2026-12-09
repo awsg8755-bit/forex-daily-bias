@@ -255,13 +255,13 @@
     <h1>Daily Bias Agent</h1>
     <span class="live-badge"><span class="live-dot"></span>LIVE</span>
   </header>
-  <div class="subtitle">Generated 2026-12-08 06:59 &middot; Source: cTrader Open API (Pepperstone, Daily TF, 7am Brisbane candle)</div>
+  <div class="subtitle">Generated 2026-12-09 05:20 &middot; Source: cTrader Open API (Pepperstone, Daily TF, 7am Brisbane candle)</div>
 
   <div class="summary-bar">
     <div class="summary-counts">
-      <span><span class="count-buy">2</span> BUY</span>
-      <span><span class="count-sell">1</span> SELL</span>
-      <span><span class="count-avoid">0</span> AVOID</span>
+      <span><span class="count-buy">1</span> BUY</span>
+      <span><span class="count-sell">0</span> SELL</span>
+      <span><span class="count-avoid">2</span> AVOID</span>
     </div>
     <button class="filter-btn active" data-filter="ALL">All</button>
     <button class="filter-btn" data-filter="BUY">BUY</button>
@@ -271,16 +271,16 @@
 
   <div class="grid" id="grid">
     
-        <div class="card sell" data-bias="SELL" style="animation-delay:0ms">
+        <div class="card avoid" data-bias="AVOID" style="animation-delay:0ms">
           <div class="scan-sweep"></div>
           <div class="card-header">
             <span class="pair">🥇 XAUUSD</span>
             <div class="header-right">
-              <span class="event-badge none">📅 No major news</span>
-              <span class="badge sell"><span class="badge-dot"></span>SELL</span>
+              <span class="event-badge-wrap"><span class="event-badge high">📅 4</span><div class="event-tooltip"><div class="event-row high"><span class="event-time">5:00AM</span><span class="event-ccy">USD</span><span class="event-name">Federal Funds Rate</span></div><div class="event-row high"><span class="event-time">5:00AM</span><span class="event-ccy">USD</span><span class="event-name">FOMC Economic Projections</span></div><div class="event-row high"><span class="event-time">5:00AM</span><span class="event-ccy">USD</span><span class="event-name">FOMC Statement</span></div><div class="event-row high"><span class="event-time">5:30AM</span><span class="event-ccy">USD</span><span class="event-name">FOMC Press Conference</span></div></div></span>
+              <span class="badge avoid"><span class="badge-dot"></span>AVOID</span>
             </div>
           </div>
-          <div class="reason">Swept prior high but closed back below it (failed breakout / reversal)</div>
+          <div class="reason">No sweep of prior high or low (inside bar)</div>
           <div class="trader-wrap">
     <svg width="100%" height="auto" viewBox="0 0 220 170" class="trader-scene" style="animation-delay:0ms">
       <!-- desk, viewed from directly above -->
@@ -299,9 +299,9 @@
 
       <!-- monitor -->
       <rect x="70" y="18" width="80" height="56" rx="7" fill="#11151f" stroke="#2a3142" stroke-width="3"/>
-      <rect x="78" y="27" width="64" height="40" rx="3" fill="#0a0d14" stroke="#ff5c5c" stroke-width="2"
-            class="screen" style="--glow:#ff5c5c"/>
-      <polygon points="110,60 85,34 135,34" fill="#ff5c5c"/>
+      <rect x="78" y="27" width="64" height="40" rx="3" fill="#0a0d14" stroke="#8b949e" stroke-width="2"
+            class="screen" style="--glow:#8b949e"/>
+      <rect x="85" y="44" width="50" height="6" rx="3" fill="#8b949e"/>
       <rect x="102" y="76" width="16" height="7" rx="2" fill="#2a3142"/>
 
       <!-- keyboard -->
@@ -340,51 +340,51 @@
           
     <svg width="220" height="130" viewBox="0 0 220 130" class="mini-chart">
       
-      <line x1="4" y1="34.6" x2="216" y2="34.6" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="4" y1="22.5" x2="216" y2="22.5" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
       <line x1="4" y1="107.5" x2="216" y2="107.5" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
     
       
-          <g class="draw-in candle-glow-buy" style="animation-delay:0ms">
-            <line x1="66.0" y1="34.6" x2="66.0" y2="107.5" stroke="#3fe074" stroke-width="2" opacity="0.5"/>
-            <rect x="53.0" y="35.1" width="26" height="28.5" rx="2" fill="#3fe074" opacity="0.5"/>
+          <g class="draw-in candle-glow-sell" style="animation-delay:0ms">
+            <line x1="66.0" y1="22.5" x2="66.0" y2="107.5" stroke="#ff5c5c" stroke-width="2" opacity="0.5"/>
+            <rect x="53.0" y="59.9" width="26" height="9.899999999999999" rx="2" fill="#ff5c5c" opacity="0.5"/>
           </g>
         
       
           <g class="draw-in candle-glow-sell" style="animation-delay:150ms">
-            <line x1="158.4" y1="22.5" x2="158.4" y2="56.0" stroke="#ff5c5c" stroke-width="2" opacity="1"/>
-            <rect x="145.4" y="37.3" width="26" height="3.9000000000000057" rx="2" fill="#ff5c5c" opacity="1"/>
+            <line x1="158.4" y1="46.9" x2="158.4" y2="99.3" stroke="#ff5c5c" stroke-width="2" opacity="1"/>
+            <rect x="145.4" y="72.5" width="26" height="22.400000000000006" rx="2" fill="#ff5c5c" opacity="1"/>
           </g>
         
-      <circle cx="158.4" cy="41.2" r="4" fill="#ff5c5c" class="pulse-dot" style="animation-delay:300ms"/>
+      <circle cx="158.4" cy="94.9" r="4" fill="#8b949e" class="pulse-dot" style="animation-delay:300ms"/>
       <text x="66.0" y="128" font-size="9" fill="#8b949e" text-anchor="middle">C1</text>
       <text x="158.4" y="128" font-size="9" fill="#e6edf3" text-anchor="middle">C2</text>
     </svg>
     
           <div class="candles">
             <div class="candle">
-              <span class="label">Friday (C1)</span>
-              <span>H 3795.87</span>
-              <span>L 3630.6</span>
-            </div>
-            <div class="candle">
-              <span class="label">Monday (C2)</span>
+              <span class="label">Monday (C1)</span>
               <span>H 3823.32</span>
               <span>L 3747.28</span>
-              <span>C 3780.9700000000003</span>
+            </div>
+            <div class="candle">
+              <span class="label">Tuesday (C2)</span>
+              <span>H 3801.5</span>
+              <span>L 3754.63</span>
+              <span>C 3758.52</span>
             </div>
           </div>
         </div>
         
-        <div class="card buy" data-bias="BUY" style="animation-delay:90ms">
+        <div class="card avoid" data-bias="AVOID" style="animation-delay:90ms">
           <div class="scan-sweep"></div>
           <div class="card-header">
             <span class="pair">🇪🇺🇬🇧 EURGBP</span>
             <div class="header-right">
-              <span class="event-badge none">📅 No major news</span>
-              <span class="badge buy"><span class="badge-dot"></span>BUY</span>
+              <span class="event-badge-wrap"><span class="event-badge medium">📅 1</span><div class="event-tooltip"><div class="event-row medium"><span class="event-time">7:10PM</span><span class="event-ccy">EUR</span><span class="event-name">ECB President Lagarde Speaks</span></div></div></span>
+              <span class="badge avoid"><span class="badge-dot"></span>AVOID</span>
             </div>
           </div>
-          <div class="reason">Swept both sides, closed above prior high (outside bar breakout up)</div>
+          <div class="reason">No sweep of prior high or low (inside bar)</div>
           <div class="trader-wrap">
     <svg width="100%" height="auto" viewBox="0 0 220 170" class="trader-scene" style="animation-delay:90ms">
       <!-- desk, viewed from directly above -->
@@ -403,9 +403,9 @@
 
       <!-- monitor -->
       <rect x="70" y="18" width="80" height="56" rx="7" fill="#11151f" stroke="#2a3142" stroke-width="3"/>
-      <rect x="78" y="27" width="64" height="40" rx="3" fill="#0a0d14" stroke="#3fe074" stroke-width="2"
-            class="screen" style="--glow:#3fe074"/>
-      <polygon points="110,34 85,60 135,60" fill="#3fe074"/>
+      <rect x="78" y="27" width="64" height="40" rx="3" fill="#0a0d14" stroke="#8b949e" stroke-width="2"
+            class="screen" style="--glow:#8b949e"/>
+      <rect x="85" y="44" width="50" height="6" rx="3" fill="#8b949e"/>
       <rect x="102" y="76" width="16" height="7" rx="2" fill="#2a3142"/>
 
       <!-- keyboard -->
@@ -444,37 +444,37 @@
           
     <svg width="220" height="130" viewBox="0 0 220 130" class="mini-chart">
       
-      <line x1="4" y1="35.6" x2="216" y2="35.6" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
-      <line x1="4" y1="94.8" x2="216" y2="94.8" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="4" y1="22.5" x2="216" y2="22.5" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="4" y1="107.5" x2="216" y2="107.5" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
     
       
           <g class="draw-in candle-glow-buy" style="animation-delay:90ms">
-            <line x1="66.0" y1="35.6" x2="66.0" y2="94.8" stroke="#3fe074" stroke-width="2" opacity="0.5"/>
-            <rect x="53.0" y="80.8" width="26" height="14.0" rx="2" fill="#3fe074" opacity="0.5"/>
+            <line x1="66.0" y1="22.5" x2="66.0" y2="107.5" stroke="#3fe074" stroke-width="2" opacity="0.5"/>
+            <rect x="53.0" y="32.0" width="26" height="73.0" rx="2" fill="#3fe074" opacity="0.5"/>
           </g>
         
       
-          <g class="draw-in candle-glow-buy" style="animation-delay:240ms">
-            <line x1="158.4" y1="22.5" x2="158.4" y2="107.5" stroke="#3fe074" stroke-width="2" opacity="1"/>
-            <rect x="145.4" y="32.0" width="26" height="73.0" rx="2" fill="#3fe074" opacity="1"/>
+          <g class="draw-in candle-glow-sell" style="animation-delay:240ms">
+            <line x1="158.4" y1="22.7" x2="158.4" y2="67.6" stroke="#ff5c5c" stroke-width="2" opacity="1"/>
+            <rect x="145.4" y="47.6" width="26" height="14.600000000000001" rx="2" fill="#ff5c5c" opacity="1"/>
           </g>
         
-      <circle cx="158.4" cy="32.0" r="4" fill="#3fe074" class="pulse-dot" style="animation-delay:390ms"/>
+      <circle cx="158.4" cy="62.2" r="4" fill="#8b949e" class="pulse-dot" style="animation-delay:390ms"/>
       <text x="66.0" y="128" font-size="9" fill="#8b949e" text-anchor="middle">C1</text>
       <text x="158.4" y="128" font-size="9" fill="#e6edf3" text-anchor="middle">C2</text>
     </svg>
     
           <div class="candles">
             <div class="candle">
-              <span class="label">Friday (C1)</span>
-              <span>H 0.83618</span>
-              <span>L 0.83287</span>
-            </div>
-            <div class="candle">
-              <span class="label">Monday (C2)</span>
+              <span class="label">Monday (C1)</span>
               <span>H 0.83691</span>
               <span>L 0.83216</span>
-              <span>C 0.83638</span>
+            </div>
+            <div class="candle">
+              <span class="label">Tuesday (C2)</span>
+              <span>H 0.8369</span>
+              <span>L 0.83439</span>
+              <span>C 0.8346899999999999</span>
             </div>
           </div>
         </div>
@@ -484,7 +484,7 @@
           <div class="card-header">
             <span class="pair">🇦🇺🇯🇵 AUDJPY</span>
             <div class="header-right">
-              <span class="event-badge-wrap"><span class="event-badge high">📅 3</span><div class="event-tooltip"><div class="event-row high"><span class="event-time">1:30PM</span><span class="event-ccy">AUD</span><span class="event-name">Cash Rate</span></div><div class="event-row high"><span class="event-time">1:30PM</span><span class="event-ccy">AUD</span><span class="event-name">RBA Rate Statement</span></div><div class="event-row high"><span class="event-time">2:30PM</span><span class="event-ccy">AUD</span><span class="event-name">RBA Press Conference</span></div></div></span>
+              <span class="event-badge none">📅 No major news</span>
               <span class="badge buy"><span class="badge-dot"></span>BUY</span>
             </div>
           </div>
@@ -549,36 +549,36 @@
     <svg width="220" height="130" viewBox="0 0 220 130" class="mini-chart">
       
       <line x1="4" y1="22.5" x2="216" y2="22.5" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
-      <line x1="4" y1="106.4" x2="216" y2="106.4" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="4" y1="67.6" x2="216" y2="67.6" stroke="#4a5568" stroke-width="1" stroke-dasharray="3,3"/>
     
       
           <g class="draw-in candle-glow-sell" style="animation-delay:180ms">
-            <line x1="66.0" y1="22.5" x2="66.0" y2="106.4" stroke="#ff5c5c" stroke-width="2" opacity="0.5"/>
-            <rect x="53.0" y="44.8" width="26" height="42.5" rx="2" fill="#ff5c5c" opacity="0.5"/>
+            <line x1="66.0" y1="22.5" x2="66.0" y2="67.6" stroke="#ff5c5c" stroke-width="2" opacity="0.5"/>
+            <rect x="53.0" y="46.9" width="26" height="16.0" rx="2" fill="#ff5c5c" opacity="0.5"/>
           </g>
         
       
-          <g class="draw-in candle-glow-sell" style="animation-delay:330ms">
-            <line x1="158.4" y1="72.1" x2="158.4" y2="107.5" stroke="#ff5c5c" stroke-width="2" opacity="1"/>
-            <rect x="145.4" y="91.2" width="26" height="12.599999999999994" rx="2" fill="#ff5c5c" opacity="1"/>
+          <g class="draw-in candle-glow-buy" style="animation-delay:330ms">
+            <line x1="158.4" y1="39.7" x2="158.4" y2="107.5" stroke="#3fe074" stroke-width="2" opacity="1"/>
+            <rect x="145.4" y="47.0" width="26" height="21.700000000000003" rx="2" fill="#3fe074" opacity="1"/>
           </g>
         
-      <circle cx="158.4" cy="103.8" r="4" fill="#3fe074" class="pulse-dot" style="animation-delay:480ms"/>
+      <circle cx="158.4" cy="47.0" r="4" fill="#3fe074" class="pulse-dot" style="animation-delay:480ms"/>
       <text x="66.0" y="128" font-size="9" fill="#8b949e" text-anchor="middle">C1</text>
       <text x="158.4" y="128" font-size="9" fill="#e6edf3" text-anchor="middle">C2</text>
     </svg>
     
           <div class="candles">
             <div class="candle">
-              <span class="label">Friday (C1)</span>
-              <span>H 106.776</span>
-              <span>L 105.53</span>
-            </div>
-            <div class="candle">
-              <span class="label">Monday (C2)</span>
+              <span class="label">Monday (C1)</span>
               <span>H 106.03999999999999</span>
               <span>L 105.514</span>
-              <span>C 105.569</span>
+            </div>
+            <div class="candle">
+              <span class="label">Tuesday (C2)</span>
+              <span>H 105.84</span>
+              <span>L 105.049</span>
+              <span>C 105.754</span>
             </div>
           </div>
         </div>
