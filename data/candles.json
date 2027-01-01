@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "cTrader Open API (Pepperstone, Daily TF, 7am Brisbane candle)",
-  "candle1_label": "Tuesday",
-  "candle2_label": "Wednesday",
+  "candle1_label": "Wednesday",
+  "candle2_label": "Thursday",
   "pairs": {
     "XAUUSD": {
       "candle1": {
-        "open": 3589.23,
-        "high": 3624.11,
-        "low": 3537.31,
-        "close": 3543.09
-      },
-      "candle2": {
         "open": 3546.27,
         "high": 3572.79,
         "low": 3513.56,
         "close": 3526.11
+      },
+      "candle2": {
+        "open": 3525.7000000000003,
+        "high": 3594.19,
+        "low": 3508.86,
+        "close": 3571.2000000000003
       }
     },
     "EURGBP": {
       "candle1": {
-        "open": 0.83439,
-        "high": 0.83566,
-        "low": 0.83363,
-        "close": 0.83463
-      },
-      "candle2": {
         "open": 0.83337,
         "high": 0.8358800000000001,
         "low": 0.83337,
         "close": 0.8343700000000001
+      },
+      "candle2": {
+        "open": 0.83335,
+        "high": 0.8348,
+        "low": 0.83167,
+        "close": 0.83192
       }
     },
     "AUDJPY": {
       "candle1": {
-        "open": 105.84,
-        "high": 106.244,
-        "low": 105.669,
-        "close": 105.69
-      },
-      "candle2": {
         "open": 105.634,
         "high": 105.872,
         "low": 104.988,
         "close": 105.077
+      },
+      "candle2": {
+        "open": 105.014,
+        "high": 105.77199999999999,
+        "low": 105.014,
+        "close": 105.51299999999999
       }
     }
   },
